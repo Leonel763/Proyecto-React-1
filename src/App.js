@@ -1,23 +1,21 @@
-import logo from './logo.svg';
 import './App.css';
+import Clima from './Componentes/Clima';
+import Lista from './Componentes/Lista';
+import Tipocambio from './Componentes/Tipocambio';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+    <div className="aplicacion">
+      <header className="encabezado">
+        <h1>Panel de Control</h1>
+        <p>Clima, tipo de cambio y lista de tareas</p>
       </header>
+
+      <div className="panel-cuadricula">
+        <Clima />
+        <Lista />
+        <Tipocambio />
+      </div>
     </div>
   );
 }
